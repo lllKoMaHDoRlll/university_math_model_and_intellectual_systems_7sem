@@ -1,0 +1,1616 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2">
+    <Prefix name="" IRI="http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Адрес"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Инфраструктура"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Льгота"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Обременение"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ОбъектНедвижимости"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ОбъявлениеНаПлощадке"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Оценка"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#РыночнаяЦена"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ФакторРиска"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Человек"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ЭкономическийФактор"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#Владеет"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#ВлияетНа"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#Доступна"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#ЗависитОт"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#Имеет"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#НаходитсяНа"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#ОцениваетсяВ"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#ПродаетсяПриПомощи"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#Прописан"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#ФакторРиска"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Адрес"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Актуальность"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ВеличинаЗадолженности"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Возраст"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Значение"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ИмеетсяПродвижение"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Имя"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#КачествоФотографий"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#КоличествоЖилыхКомнат"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Название"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Оценка"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Площадка"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Площадь"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Подтип"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Причина"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#СостояниеМебели"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#СтадияСтроительства"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Статус"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Текст"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ТекущееСостояние"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Тип"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#УдаленностьОтТочекИнтереса"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#УказаннаяЦена"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#УправляющаяКомпания"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ФакторРиска2"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Этаж"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Адрес1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Адрес2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Адрес3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Адрес4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Арест1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Ипотека1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Ипотека2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Магазин1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Магазин2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Магазин3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Объект1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Объект2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Объект3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Объект4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ПлохаяОценкаИнфляция"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ПлохаяОценкаНаценка"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ПлохаяОценкаОбременение"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ПлохаяОценкаСостояние"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ПлохаяОценкаУдаленностьОтТочекИнтереса"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#РыночнаяЦена1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#РыночнаяЦена2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#РыночнаяЦена3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#РыночнаяЦена4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#СтавкаЦБТекущая"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#СтавкиПоИпотеке"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#УровеньИнфляцииТекущий"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#УровеньСпросПредложениеТекущий"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ХорошаяОценкаИнфляция"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ХорошаяОценкаНаценка"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ХорошаяОценкаСостояние"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ХорошаяОценкаУдаленностьОтТочекИнтереса"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Человек1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Человек2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Человек3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Человек4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Человек5"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Человек6"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Человек7"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    </Declaration>
+    <ClassAssertion>
+        <Class IRI="#Адрес"/>
+        <NamedIndividual IRI="#Адрес1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Адрес"/>
+        <NamedIndividual IRI="#Адрес2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Адрес"/>
+        <NamedIndividual IRI="#Адрес3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Адрес"/>
+        <NamedIndividual IRI="#Адрес4"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Обременение"/>
+        <NamedIndividual IRI="#Арест1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Льгота"/>
+        <NamedIndividual IRI="#Ипотека1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Обременение"/>
+        <NamedIndividual IRI="#Ипотека2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Инфраструктура"/>
+        <NamedIndividual IRI="#Магазин1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Инфраструктура"/>
+        <NamedIndividual IRI="#Магазин2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Инфраструктура"/>
+        <NamedIndividual IRI="#Магазин3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Инфраструктура"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Инфраструктура"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ОбъектНедвижимости"/>
+        <NamedIndividual IRI="#Объект1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ОбъектНедвижимости"/>
+        <NamedIndividual IRI="#Объект2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ОбъектНедвижимости"/>
+        <NamedIndividual IRI="#Объект3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ОбъектНедвижимости"/>
+        <NamedIndividual IRI="#Объект4"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ОбъявлениеНаПлощадке"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ОбъявлениеНаПлощадке"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ОбъявлениеНаПлощадке"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Оценка"/>
+        <NamedIndividual IRI="#ПлохаяОценкаИнфляция"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Оценка"/>
+        <NamedIndividual IRI="#ПлохаяОценкаНаценка"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Оценка"/>
+        <NamedIndividual IRI="#ПлохаяОценкаОбременение"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Оценка"/>
+        <NamedIndividual IRI="#ПлохаяОценкаСостояние"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Оценка"/>
+        <NamedIndividual IRI="#ПлохаяОценкаУдаленностьОтТочекИнтереса"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#РыночнаяЦена"/>
+        <NamedIndividual IRI="#РыночнаяЦена1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#РыночнаяЦена"/>
+        <NamedIndividual IRI="#РыночнаяЦена2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#РыночнаяЦена"/>
+        <NamedIndividual IRI="#РыночнаяЦена3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#РыночнаяЦена"/>
+        <NamedIndividual IRI="#РыночнаяЦена4"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ЭкономическийФактор"/>
+        <NamedIndividual IRI="#СтавкаЦБТекущая"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ЭкономическийФактор"/>
+        <NamedIndividual IRI="#СтавкиПоИпотеке"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ЭкономическийФактор"/>
+        <NamedIndividual IRI="#УровеньИнфляцииТекущий"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ЭкономическийФактор"/>
+        <NamedIndividual IRI="#УровеньСпросПредложениеТекущий"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Оценка"/>
+        <NamedIndividual IRI="#ХорошаяОценкаИнфляция"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Оценка"/>
+        <NamedIndividual IRI="#ХорошаяОценкаНаценка"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Оценка"/>
+        <NamedIndividual IRI="#ХорошаяОценкаСостояние"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Оценка"/>
+        <NamedIndividual IRI="#ХорошаяОценкаУдаленностьОтТочекИнтереса"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Человек"/>
+        <NamedIndividual IRI="#Человек1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Человек"/>
+        <NamedIndividual IRI="#Человек2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Человек"/>
+        <NamedIndividual IRI="#Человек3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Человек"/>
+        <NamedIndividual IRI="#Человек4"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Человек"/>
+        <NamedIndividual IRI="#Человек5"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Человек"/>
+        <NamedIndividual IRI="#Человек6"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Человек"/>
+        <NamedIndividual IRI="#Человек7"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Адрес1"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Адрес2"/>
+        <NamedIndividual IRI="#Магазин1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Адрес3"/>
+        <NamedIndividual IRI="#Магазин1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Адрес4"/>
+        <NamedIndividual IRI="#Магазин3"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Адрес4"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Доступна"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <NamedIndividual IRI="#Ипотека1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <NamedIndividual IRI="#ПлохаяОценкаИнфляция"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <NamedIndividual IRI="#ХорошаяОценкаНаценка"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#НаходитсяНа"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <NamedIndividual IRI="#Адрес1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#ОцениваетсяВ"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <NamedIndividual IRI="#РыночнаяЦена1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#ПродаетсяПриПомощи"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Прописан"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <NamedIndividual IRI="#Человек1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <NamedIndividual IRI="#Арест1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <NamedIndividual IRI="#ПлохаяОценкаИнфляция"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <NamedIndividual IRI="#ПлохаяОценкаНаценка"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <NamedIndividual IRI="#ПлохаяОценкаОбременение"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <NamedIndividual IRI="#ХорошаяОценкаУдаленностьОтТочекИнтереса"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#НаходитсяНа"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <NamedIndividual IRI="#Адрес2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#ОцениваетсяВ"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <NamedIndividual IRI="#РыночнаяЦена2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#ПродаетсяПриПомощи"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Прописан"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <NamedIndividual IRI="#Человек2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Доступна"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <NamedIndividual IRI="#Ипотека1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <NamedIndividual IRI="#ПлохаяОценкаИнфляция"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <NamedIndividual IRI="#ХорошаяОценкаНаценка"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#НаходитсяНа"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <NamedIndividual IRI="#Адрес3"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#ОцениваетсяВ"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <NamedIndividual IRI="#РыночнаяЦена3"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#ПродаетсяПриПомощи"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке3"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Прописан"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <NamedIndividual IRI="#Человек3"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Прописан"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <NamedIndividual IRI="#Человек4"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Прописан"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <NamedIndividual IRI="#Человек5"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <NamedIndividual IRI="#ПлохаяОценкаИнфляция"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <NamedIndividual IRI="#ПлохаяОценкаНаценка"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Имеет"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <NamedIndividual IRI="#ХорошаяОценкаУдаленностьОтТочекИнтереса"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#НаходитсяНа"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <NamedIndividual IRI="#Адрес4"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#ОцениваетсяВ"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <NamedIndividual IRI="#РыночнаяЦена4"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#ПродаетсяПриПомощи"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Прописан"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <NamedIndividual IRI="#Человек6"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Прописан"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <NamedIndividual IRI="#Человек7"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Владеет"/>
+        <NamedIndividual IRI="#Человек1"/>
+        <NamedIndividual IRI="#Объект1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Владеет"/>
+        <NamedIndividual IRI="#Человек2"/>
+        <NamedIndividual IRI="#Объект2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Владеет"/>
+        <NamedIndividual IRI="#Человек4"/>
+        <NamedIndividual IRI="#Объект3"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#Владеет"/>
+        <NamedIndividual IRI="#Человек7"/>
+        <NamedIndividual IRI="#Объект4"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Адрес"/>
+        <NamedIndividual IRI="#Адрес1"/>
+        <Literal>Россия, г. Краснодар, ул. Северная, д. 1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УдаленностьОтТочекИнтереса"/>
+        <NamedIndividual IRI="#Адрес1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УправляющаяКомпания"/>
+        <NamedIndividual IRI="#Адрес1"/>
+        <Literal>Дом комфорта</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Адрес"/>
+        <NamedIndividual IRI="#Адрес2"/>
+        <Literal>Россия, г. Краснодар, ул. Садовая, д. 23</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УдаленностьОтТочекИнтереса"/>
+        <NamedIndividual IRI="#Адрес2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УправляющаяКомпания"/>
+        <NamedIndividual IRI="#Адрес2"/>
+        <Literal>Чистота и глянец</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Адрес"/>
+        <NamedIndividual IRI="#Адрес3"/>
+        <Literal>Россия, г. Краснодар, ул. Ставропольская, д.225, к. 2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УдаленностьОтТочекИнтереса"/>
+        <NamedIndividual IRI="#Адрес3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УправляющаяКомпания"/>
+        <NamedIndividual IRI="#Адрес3"/>
+        <Literal>Дом комфорта</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Адрес"/>
+        <NamedIndividual IRI="#Адрес4"/>
+        <Literal>Россия, г. Краснодар, ул. Ставропольская, д.135</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УдаленностьОтТочекИнтереса"/>
+        <NamedIndividual IRI="#Адрес4"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УправляющаяКомпания"/>
+        <NamedIndividual IRI="#Адрес4"/>
+        <Literal>Чистый город</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ВеличинаЗадолженности"/>
+        <NamedIndividual IRI="#Арест1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">12234.4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Причина"/>
+        <NamedIndividual IRI="#Арест1"/>
+        <Literal>Задолженность оплаты ЖКХ</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#Арест1"/>
+        <Literal>Арест</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#Ипотека1"/>
+        <Literal>Ипотека</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ВеличинаЗадолженности"/>
+        <NamedIndividual IRI="#Ипотека2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">763230</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#Ипотека2"/>
+        <Literal>Ипотека</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Название"/>
+        <NamedIndividual IRI="#Магазин1"/>
+        <Literal>Магнит</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Подтип"/>
+        <NamedIndividual IRI="#Магазин1"/>
+        <Literal>Продуктовый магазин</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Статус"/>
+        <NamedIndividual IRI="#Магазин1"/>
+        <Literal>Построен</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#Магазин1"/>
+        <Literal>Магазин</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Название"/>
+        <NamedIndividual IRI="#Магазин2"/>
+        <Literal>Пятерочка</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Подтип"/>
+        <NamedIndividual IRI="#Магазин2"/>
+        <Literal>Продуктовый магазин</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Статус"/>
+        <NamedIndividual IRI="#Магазин2"/>
+        <Literal>Построен</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#Магазин2"/>
+        <Literal>Магазин</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Название"/>
+        <NamedIndividual IRI="#Магазин3"/>
+        <Literal>Лотус</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Подтип"/>
+        <NamedIndividual IRI="#Магазин3"/>
+        <Literal>Продуктовый магазин</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Статус"/>
+        <NamedIndividual IRI="#Магазин3"/>
+        <Literal>Построен</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#Магазин3"/>
+        <Literal>Магазин</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Название"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение1"/>
+        <Literal>МБОУ СОШ №2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Подтип"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение1"/>
+        <Literal>Школа</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Статус"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение1"/>
+        <Literal>Построена</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение1"/>
+        <Literal>Образовательное учреждение</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Название"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение2"/>
+        <Literal>Детский сад Ромашка</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Подтип"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение2"/>
+        <Literal>Детский сад</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Статус"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение2"/>
+        <Literal>Построен</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#ОбразовательноеУчреждение2"/>
+        <Literal>Образовательное учреждение</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Адрес"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <Literal>Россия, г. Краснодар, ул. Северная 1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">7</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#КоличествоЖилыхКомнат"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Площадь"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">43.9</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#СостояниеМебели"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <Literal>Среднее</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#СтадияСтроительства"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <Literal>Сдан</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ТекущееСостояние"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <Literal>Удовлетворительное</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Этаж"/>
+        <NamedIndividual IRI="#Объект1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#КоличествоЖилыхКомнат"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Площадь"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">82.9</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#СостояниеМебели"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <Literal>Удовлетворительное</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#СтадияСтроительства"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <Literal>Сдан</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ТекущееСостояние"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <Literal>Плохое</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Этаж"/>
+        <NamedIndividual IRI="#Объект2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#КоличествоЖилыхКомнат"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Площадь"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">27.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#СостояниеМебели"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <Literal>Отличное</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#СтадияСтроительства"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <Literal>Сдан</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ТекущееСостояние"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <Literal>Отличное</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Этаж"/>
+        <NamedIndividual IRI="#Объект3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">9</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">23</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#КоличествоЖилыхКомнат"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Площадь"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">51.1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#СостояниеМебели"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <Literal>Хорошее</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#СтадияСтроительства"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <Literal>Сдан</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ТекущееСостояние"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <Literal>Хорошее</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Этаж"/>
+        <NamedIndividual IRI="#Объект4"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ИмеетсяПродвижение"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#КачествоФотографий"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Площадка"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке1"/>
+        <Literal>Авито</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Текст"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке1"/>
+        <Literal>Продается замечательная очень крутая квартира на 6ом этаже в центре города. Торг на пороге</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УказаннаяЦена"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3140000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ИмеетсяПродвижение"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#КачествоФотографий"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Площадка"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке2"/>
+        <Literal>Циан</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Текст"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке2"/>
+        <Literal>Продается квартирка</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УказаннаяЦена"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">6300500</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ИмеетсяПродвижение"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#КачествоФотографий"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Площадка"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">Авито</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Текст"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке3"/>
+        <Literal>Крутая квартира</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#УказаннаяЦена"/>
+        <NamedIndividual IRI="#ОбъявлениеНаПлощадке3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">6000000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#ПлохаяОценкаИнфляция"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">-3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#ПлохаяОценкаНаценка"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">-10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#ПлохаяОценкаОбременение"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">-10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#ПлохаяОценкаСостояние"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">-5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#ПлохаяОценкаУдаленностьОтТочекИнтереса"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">-2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#РыночнаяЦена1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3450000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#РыночнаяЦена2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">4000000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#РыночнаяЦена3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5400000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#РыночнаяЦена4"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1700000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Актуальность"/>
+        <NamedIndividual IRI="#СтавкаЦБТекущая"/>
+        <Literal>Текущий</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#СтавкаЦБТекущая"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#СтавкаЦБТекущая"/>
+        <Literal>СтавкаЦБ</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Актуальность"/>
+        <NamedIndividual IRI="#СтавкиПоИпотеке"/>
+        <Literal>Текущий</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#СтавкиПоИпотеке"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">25</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#СтавкиПоИпотеке"/>
+        <Literal>Ставки по ипотеке</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Актуальность"/>
+        <NamedIndividual IRI="#УровеньИнфляцииТекущий"/>
+        <Literal>Текущий</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#УровеньИнфляцииТекущий"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">7</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#УровеньИнфляцииТекущий"/>
+        <Literal>Уровень инфляции</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Актуальность"/>
+        <NamedIndividual IRI="#УровеньСпросПредложениеТекущий"/>
+        <Literal>Текущий</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#УровеньСпросПредложениеТекущий"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10.2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Тип"/>
+        <NamedIndividual IRI="#УровеньСпросПредложениеТекущий"/>
+        <Literal>Уровень спроса и предложения</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#ХорошаяОценкаИнфляция"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#ХорошаяОценкаНаценка"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#ХорошаяОценкаСостояние"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Значение"/>
+        <NamedIndividual IRI="#ХорошаяОценкаУдаленностьОтТочекИнтереса"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Человек1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">32</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Имя"/>
+        <NamedIndividual IRI="#Человек1"/>
+        <Literal>Иванов Андрей</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Человек2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Имя"/>
+        <NamedIndividual IRI="#Человек2"/>
+        <Literal>Антонов Валерий Владимирович</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Человек3"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">27</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Имя"/>
+        <NamedIndividual IRI="#Человек3"/>
+        <Literal>Белоусова Елена Александровна</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Человек4"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">64</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Имя"/>
+        <NamedIndividual IRI="#Человек4"/>
+        <Literal>Шундин Павел Эдуардович</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Человек5"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">43</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Имя"/>
+        <NamedIndividual IRI="#Человек5"/>
+        <Literal>Мозаева Мария Георгиевна</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Человек6"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">23</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Имя"/>
+        <NamedIndividual IRI="#Человек6"/>
+        <Literal>Буденов Игорь Михайлович</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Возраст"/>
+        <NamedIndividual IRI="#Человек7"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">25</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#Имя"/>
+        <NamedIndividual IRI="#Человек7"/>
+        <Literal>Буденова Анастасия Олеговна</Literal>
+    </DataPropertyAssertion>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Плохая удаленность от точек интереса</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#ОбъектНедвижимости"/>
+                <Variable IRI="/obj"/>
+            </ClassAtom>
+            <ClassAtom>
+                <Class IRI="#Адрес"/>
+                <Variable IRI="/adr"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#НаходитсяНа"/>
+                <Variable IRI="/obj"/>
+                <Variable IRI="/adr"/>
+            </ObjectPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#УдаленностьОтТочекИнтереса"/>
+                <Variable IRI="/adr"/>
+                <Variable IRI="/udl"/>
+            </DataPropertyAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#greaterThan">
+                <Variable IRI="/udl"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+            </BuiltInAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#Имеет"/>
+                <Variable IRI="/obj"/>
+                <NamedIndividual IRI="#ПлохаяОценкаУдаленностьОтТочекИнтереса"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Хорошая удаленность от точек интереса</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#ОбъектНедвижимости"/>
+                <Variable IRI="/obj"/>
+            </ClassAtom>
+            <ClassAtom>
+                <Class IRI="#Адрес"/>
+                <Variable IRI="/adr"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#НаходитсяНа"/>
+                <Variable IRI="/obj"/>
+                <Variable IRI="/adr"/>
+            </ObjectPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#УдаленностьОтТочекИнтереса"/>
+                <Variable IRI="/adr"/>
+                <Variable IRI="/udl"/>
+            </DataPropertyAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#lessThan">
+                <Variable IRI="/udl"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">10</Literal>
+            </BuiltInAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#Имеет"/>
+                <Variable IRI="/obj"/>
+                <NamedIndividual IRI="#ХорошаяОценкаУдаленностьОтТочекИнтереса"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Обременение</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#ОбъектНедвижимости"/>
+                <Variable IRI="/obj"/>
+            </ClassAtom>
+            <ClassAtom>
+                <Class IRI="#Обременение"/>
+                <Variable IRI="/obr"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#Имеет"/>
+                <Variable IRI="/obj"/>
+                <Variable IRI="/obr"/>
+            </ObjectPropertyAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#Имеет"/>
+                <Variable IRI="/obj"/>
+                <NamedIndividual IRI="#ПлохаяОценкаОбременение"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Плохая наценка</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#ОбъектНедвижимости"/>
+                <Variable IRI="/obj"/>
+            </ClassAtom>
+            <ClassAtom>
+                <Class IRI="#РыночнаяЦена"/>
+                <Variable IRI="/price"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#ОцениваетсяВ"/>
+                <Variable IRI="/obj"/>
+                <Variable IRI="/price"/>
+            </ObjectPropertyAtom>
+            <ClassAtom>
+                <Class IRI="#ОбъявлениеНаПлощадке"/>
+                <Variable IRI="/obv"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#ПродаетсяПриПомощи"/>
+                <Variable IRI="/obj"/>
+                <Variable IRI="/obv"/>
+            </ObjectPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#Значение"/>
+                <Variable IRI="/price"/>
+                <Variable IRI="/pt"/>
+            </DataPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#УказаннаяЦена"/>
+                <Variable IRI="/obv"/>
+                <Variable IRI="/pf"/>
+            </DataPropertyAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#divide">
+                <Variable IRI="/mul"/>
+                <Variable IRI="/pf"/>
+                <Variable IRI="/pt"/>
+            </BuiltInAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#greaterThan">
+                <Variable IRI="/mul"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.5</Literal>
+            </BuiltInAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#Имеет"/>
+                <Variable IRI="/obj"/>
+                <NamedIndividual IRI="#ПлохаяОценкаНаценка"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Хорошая наценка</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#ОбъектНедвижимости"/>
+                <Variable IRI="/obj"/>
+            </ClassAtom>
+            <ClassAtom>
+                <Class IRI="#РыночнаяЦена"/>
+                <Variable IRI="/price"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#ОцениваетсяВ"/>
+                <Variable IRI="/obj"/>
+                <Variable IRI="/price"/>
+            </ObjectPropertyAtom>
+            <ClassAtom>
+                <Class IRI="#ОбъявлениеНаПлощадке"/>
+                <Variable IRI="/obv"/>
+            </ClassAtom>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#ПродаетсяПриПомощи"/>
+                <Variable IRI="/obj"/>
+                <Variable IRI="/obv"/>
+            </ObjectPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#Значение"/>
+                <Variable IRI="/price"/>
+                <Variable IRI="/pt"/>
+            </DataPropertyAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#УказаннаяЦена"/>
+                <Variable IRI="/obv"/>
+                <Variable IRI="/pf"/>
+            </DataPropertyAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#divide">
+                <Variable IRI="/mul"/>
+                <Variable IRI="/pf"/>
+                <Variable IRI="/pt"/>
+            </BuiltInAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#lessThan">
+                <Variable IRI="/mul"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1.5</Literal>
+            </BuiltInAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#Имеет"/>
+                <Variable IRI="/obj"/>
+                <NamedIndividual IRI="#ХорошаяОценкаНаценка"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Плохая инфляция</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#ОбъектНедвижимости"/>
+                <Variable IRI="/obj"/>
+            </ClassAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#Значение"/>
+                <NamedIndividual IRI="#УровеньИнфляцииТекущий"/>
+                <Variable IRI="/inf"/>
+            </DataPropertyAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#greaterThan">
+                <Variable IRI="/inf"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5</Literal>
+            </BuiltInAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#Имеет"/>
+                <Variable IRI="/obj"/>
+                <NamedIndividual IRI="#ПлохаяОценкаИнфляция"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <DLSafeRule>
+        <Annotation>
+            <AnnotationProperty IRI="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+            <Literal></Literal>
+        </Annotation>
+        <Annotation>
+            <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+            <Literal>Хорошая инфляция</Literal>
+        </Annotation>
+        <Body>
+            <ClassAtom>
+                <Class IRI="#ОбъектНедвижимости"/>
+                <Variable IRI="/obj"/>
+            </ClassAtom>
+            <DataPropertyAtom>
+                <DataProperty IRI="#Значение"/>
+                <NamedIndividual IRI="#УровеньИнфляцииТекущий"/>
+                <Variable IRI="/inf"/>
+            </DataPropertyAtom>
+            <BuiltInAtom IRI="http://www.w3.org/2003/11/swrlb#lessThan">
+                <Variable IRI="/inf"/>
+                <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5</Literal>
+            </BuiltInAtom>
+        </Body>
+        <Head>
+            <ObjectPropertyAtom>
+                <ObjectProperty IRI="#Имеет"/>
+                <Variable IRI="/obj"/>
+                <NamedIndividual IRI="#ХорошаяОценкаИнфляция"/>
+            </ObjectPropertyAtom>
+        </Head>
+    </DLSafeRule>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="owl:deprecated"/>
+        <IRI>#ФакторРиска</IRI>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="owl:deprecated"/>
+        <IRI>#ФакторРиска2</IRI>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#boolean">true</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

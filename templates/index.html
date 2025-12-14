@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Фильтры</title>
+</head>
+<body>
+    <h1>Заполните фильтры</h1>
+    <form action="/objects" method="post">
+        <div>
+            <label for="age_from">Возраст от</label>
+            <input type="number" name="age_from">
+        </div>
+        <div>
+            <label for="age_to">Возраст до</label>
+            <input type="number" name="age_to">
+        </div>
+        <div>
+            <label for="rooms_count">Количество комнат</label>
+            <input type="number" name="rooms_count">
+        </div>
+        <div>
+            <label for="build_stage">Стадия строительства</label>
+            <input type="text" name="build_stage">
+        </div>
+        <div>
+            <label for="square_from">Площадь от</label>
+            <input type="number" name="square_from">
+        </div>
+        <div>
+            <label for="square_to">Площадь до</label>
+            <input type="number" name="square_to">
+        </div>
+        <div>
+            <label for="floor_from">Этаж от</label>
+            <input type="number" name="floor_from">
+        </div>
+        <div>
+            <label for="floor_to">Этаж до</label>
+            <input type="number" name="floor_to">
+        </div>
+
+        <input type="submit" value="Найти">
+    </form>
+</body>
+</html>

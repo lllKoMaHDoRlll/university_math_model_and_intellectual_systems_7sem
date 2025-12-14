@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Объекты</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        tr:nth-child(even){background-color: #f2f2f2;}
+    </style>
+</head>
+<body>
+    <h1>Объекты:</h1>
+    <table>
+        <tr>
+            <th>Название объекта</th>
+            <th>Адрес</th>
+            <th>Возраст</th>
+            <th>Количество комнат</th>
+            <th>Площадь</th>
+            <th>Этаж</th>
+            <th>Оценка</th>
+        </tr>
+        {% for object in objects %}
+        <tr>
+            <td>{{ object.object_name.split("/")[-1] }}</td>
+            <td>{{ object.address }}</td>
+            <td>{{ object.age }}</td>
+            <td>{{ object.rooms_count }}</td>
+            <td>{{ object.square }}</td>
+            <td>{{ object.floor }}</td>
+            <td>{{ object.score }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/">Назад</a>
+</body>
+</html>

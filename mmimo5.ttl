@@ -1,0 +1,1017 @@
+@prefix : <http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2/> .
+
+<http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2> rdf:type owl:Ontology .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+<http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Владеет
+:Владеет rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ВлияетНа
+:ВлияетНа rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Доступна
+:Доступна rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ЗависитОт
+:ЗависитОт rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Имеет
+:Имеет rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#НаходитсяНа
+:НаходитсяНа rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ОцениваетсяВ
+:ОцениваетсяВ rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ПродаетсяПриПомощи
+:ПродаетсяПриПомощи rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Прописан
+:Прописан rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ФакторРиска
+:ФакторРиска rdf:type owl:ObjectProperty .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Адрес
+:Адрес rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Актуальность
+:Актуальность rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ВеличинаЗадолженности
+:ВеличинаЗадолженности rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Возраст
+:Возраст rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Значение
+:Значение rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ИмеетсяПродвижение
+:ИмеетсяПродвижение rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Имя
+:Имя rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#КачествоФотографий
+:КачествоФотографий rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#КоличествоЖилыхКомнат
+:КоличествоЖилыхКомнат rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Название
+:Название rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Оценка
+:Оценка rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Площадка
+:Площадка rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Площадь
+:Площадь rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Подтип
+:Подтип rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Причина
+:Причина rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#СостояниеМебели
+:СостояниеМебели rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#СтадияСтроительства
+:СтадияСтроительства rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Статус
+:Статус rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Текст
+:Текст rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ТекущееСостояние
+:ТекущееСостояние rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Тип
+:Тип rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#УдаленностьОтТочекИнтереса
+:УдаленностьОтТочекИнтереса rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#УказаннаяЦена
+:УказаннаяЦена rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#УправляющаяКомпания
+:УправляющаяКомпания rdf:type owl:DatatypeProperty .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ФакторРиска2
+:ФакторРиска2 rdf:type owl:DatatypeProperty ;
+              owl:deprecated "true"^^xsd:boolean .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Этаж
+:Этаж rdf:type owl:DatatypeProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Адрес
+:Адрес rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Инфраструктура
+:Инфраструктура rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Льгота
+:Льгота rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Обременение
+:Обременение rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ОбъектНедвижимости
+:ОбъектНедвижимости rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ОбъявлениеНаПлощадке
+:ОбъявлениеНаПлощадке rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Оценка
+:Оценка rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#РыночнаяЦена
+:РыночнаяЦена rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ФакторРиска
+:ФакторРиска rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Человек
+:Человек rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ЭкономическийФактор
+:ЭкономическийФактор rdf:type owl:Class .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Адрес1
+:Адрес1 rdf:type owl:NamedIndividual ,
+                 :Адрес ;
+        :Имеет :ОбразовательноеУчреждение1 ;
+        :Адрес "Россия, г. Краснодар, ул. Северная, д. 1" ;
+        :УдаленностьОтТочекИнтереса 10 ;
+        :УправляющаяКомпания "Дом комфорта" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Адрес2
+:Адрес2 rdf:type owl:NamedIndividual ,
+                 :Адрес ;
+        :Имеет :Магазин1 ;
+        :Адрес "Россия, г. Краснодар, ул. Садовая, д. 23" ;
+        :УдаленностьОтТочекИнтереса 5 ;
+        :УправляющаяКомпания "Чистота и глянец" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Адрес3
+:Адрес3 rdf:type owl:NamedIndividual ,
+                 :Адрес ;
+        :Имеет :Магазин1 ;
+        :Адрес "Россия, г. Краснодар, ул. Ставропольская, д.225, к. 2" ;
+        :УдаленностьОтТочекИнтереса 20 ;
+        :УправляющаяКомпания "Дом комфорта" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Адрес4
+:Адрес4 rdf:type owl:NamedIndividual ,
+                 :Адрес ;
+        :Имеет :Магазин3 ,
+               :ОбразовательноеУчреждение2 ;
+        :Адрес "Россия, г. Краснодар, ул. Ставропольская, д.135" ;
+        :УдаленностьОтТочекИнтереса 2 ;
+        :УправляющаяКомпания "Чистый город" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Арест1
+:Арест1 rdf:type owl:NamedIndividual ,
+                 :Обременение ;
+        :ВеличинаЗадолженности 12234.4 ;
+        :Причина "Задолженность оплаты ЖКХ" ;
+        :Тип "Арест" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Ипотека1
+:Ипотека1 rdf:type owl:NamedIndividual ,
+                   :Льгота ;
+          :Тип "Ипотека" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Ипотека2
+:Ипотека2 rdf:type owl:NamedIndividual ,
+                   :Обременение ;
+          :ВеличинаЗадолженности 763230 ;
+          :Тип "Ипотека" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Магазин1
+:Магазин1 rdf:type owl:NamedIndividual ,
+                   :Инфраструктура ;
+          :Название "Магнит" ;
+          :Подтип "Продуктовый магазин" ;
+          :Статус "Построен" ;
+          :Тип "Магазин" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Магазин2
+:Магазин2 rdf:type owl:NamedIndividual ,
+                   :Инфраструктура ;
+          :Название "Пятерочка" ;
+          :Подтип "Продуктовый магазин" ;
+          :Статус "Построен" ;
+          :Тип "Магазин" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Магазин3
+:Магазин3 rdf:type owl:NamedIndividual ,
+                   :Инфраструктура ;
+          :Название "Лотус" ;
+          :Подтип "Продуктовый магазин" ;
+          :Статус "Построен" ;
+          :Тип "Магазин" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ОбразовательноеУчреждение1
+:ОбразовательноеУчреждение1 rdf:type owl:NamedIndividual ,
+                                     :Инфраструктура ;
+                            :Название "МБОУ СОШ №2" ;
+                            :Подтип "Школа" ;
+                            :Статус "Построена" ;
+                            :Тип "Образовательное учреждение" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ОбразовательноеУчреждение2
+:ОбразовательноеУчреждение2 rdf:type owl:NamedIndividual ,
+                                     :Инфраструктура ;
+                            :Название "Детский сад Ромашка" ;
+                            :Подтип "Детский сад" ;
+                            :Статус "Построен" ;
+                            :Тип "Образовательное учреждение" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Объект1
+:Объект1 rdf:type owl:NamedIndividual ,
+                  :ОбъектНедвижимости ;
+         :Доступна :Ипотека1 ;
+         :Имеет :ПлохаяОценкаИнфляция ,
+                :ХорошаяОценкаНаценка ;
+         :НаходитсяНа :Адрес1 ;
+         :ОцениваетсяВ :РыночнаяЦена1 ;
+         :ПродаетсяПриПомощи :ОбъявлениеНаПлощадке1 ;
+         :Прописан :Человек1 ;
+         :Адрес "Россия, г. Краснодар, ул. Северная 1" ;
+         :Возраст 7 ;
+         :КоличествоЖилыхКомнат 2 ;
+         :Площадь 43.9 ;
+         :СостояниеМебели "Среднее" ;
+         :СтадияСтроительства "Сдан" ;
+         :ТекущееСостояние "Удовлетворительное" ;
+         :Этаж 6 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Объект2
+:Объект2 rdf:type owl:NamedIndividual ,
+                  :ОбъектНедвижимости ;
+         :Имеет :Арест1 ,
+                :ПлохаяОценкаИнфляция ,
+                :ПлохаяОценкаНаценка ,
+                :ПлохаяОценкаОбременение ,
+                :ХорошаяОценкаУдаленностьОтТочекИнтереса ;
+         :НаходитсяНа :Адрес2 ;
+         :ОцениваетсяВ :РыночнаяЦена2 ;
+         :ПродаетсяПриПомощи :ОбъявлениеНаПлощадке2 ;
+         :Прописан :Человек2 ;
+         :Возраст 2 ;
+         :КоличествоЖилыхКомнат 3 ;
+         :Площадь 82.9 ;
+         :СостояниеМебели "Удовлетворительное" ;
+         :СтадияСтроительства "Сдан" ;
+         :ТекущееСостояние "Плохое" ;
+         :Этаж 2 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Объект3
+:Объект3 rdf:type owl:NamedIndividual ,
+                  :ОбъектНедвижимости ;
+         :Доступна :Ипотека1 ;
+         :Имеет :ПлохаяОценкаИнфляция ,
+                :ХорошаяОценкаНаценка ;
+         :НаходитсяНа :Адрес3 ;
+         :ОцениваетсяВ :РыночнаяЦена3 ;
+         :ПродаетсяПриПомощи :ОбъявлениеНаПлощадке3 ;
+         :Прописан :Человек3 ,
+                   :Человек4 ,
+                   :Человек5 ;
+         :Возраст 1 ;
+         :КоличествоЖилыхКомнат 1 ;
+         :Площадь 27.5 ;
+         :СостояниеМебели "Отличное" ;
+         :СтадияСтроительства "Сдан" ;
+         :ТекущееСостояние "Отличное" ;
+         :Этаж 9 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Объект4
+:Объект4 rdf:type owl:NamedIndividual ,
+                  :ОбъектНедвижимости ;
+         :Имеет :ПлохаяОценкаИнфляция ,
+                :ПлохаяОценкаНаценка ,
+                :ХорошаяОценкаУдаленностьОтТочекИнтереса ;
+         :НаходитсяНа :Адрес4 ;
+         :ОцениваетсяВ :РыночнаяЦена4 ;
+         :ПродаетсяПриПомощи :ОбъявлениеНаПлощадке1 ;
+         :Прописан :Человек6 ,
+                   :Человек7 ;
+         :Возраст 23 ;
+         :КоличествоЖилыхКомнат 2 ;
+         :Площадь 51.1 ;
+         :СостояниеМебели "Хорошее" ;
+         :СтадияСтроительства "Сдан" ;
+         :ТекущееСостояние "Хорошее" ;
+         :Этаж 3 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ОбъявлениеНаПлощадке1
+:ОбъявлениеНаПлощадке1 rdf:type owl:NamedIndividual ,
+                                :ОбъявлениеНаПлощадке ;
+                       :ИмеетсяПродвижение 1 ;
+                       :КачествоФотографий 5 ;
+                       :Площадка "Авито" ;
+                       :Текст "Продается замечательная очень крутая квартира на 6ом этаже в центре города. Торг на пороге" ;
+                       :УказаннаяЦена 3140000 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ОбъявлениеНаПлощадке2
+:ОбъявлениеНаПлощадке2 rdf:type owl:NamedIndividual ,
+                                :ОбъявлениеНаПлощадке ;
+                       :ИмеетсяПродвижение 0 ;
+                       :КачествоФотографий 3 ;
+                       :Площадка "Циан" ;
+                       :Текст "Продается квартирка" ;
+                       :УказаннаяЦена 6300500 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ОбъявлениеНаПлощадке3
+:ОбъявлениеНаПлощадке3 rdf:type owl:NamedIndividual ,
+                                :ОбъявлениеНаПлощадке ;
+                       :ИмеетсяПродвижение 1 ;
+                       :КачествоФотографий 10 ;
+                       :Площадка "Авито" ;
+                       :Текст "Крутая квартира" ;
+                       :УказаннаяЦена 6000000 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ПлохаяОценкаИнфляция
+:ПлохаяОценкаИнфляция rdf:type owl:NamedIndividual ,
+                               :Оценка ;
+                      :Значение -3 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ПлохаяОценкаНаценка
+:ПлохаяОценкаНаценка rdf:type owl:NamedIndividual ,
+                              :Оценка ;
+                     :Значение -10 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ПлохаяОценкаОбременение
+:ПлохаяОценкаОбременение rdf:type owl:NamedIndividual ,
+                                  :Оценка ;
+                         :Значение -10 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ПлохаяОценкаСостояние
+:ПлохаяОценкаСостояние rdf:type owl:NamedIndividual ,
+                                :Оценка ;
+                       :Значение -5 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ПлохаяОценкаУдаленностьОтТочекИнтереса
+:ПлохаяОценкаУдаленностьОтТочекИнтереса rdf:type owl:NamedIndividual ,
+                                                 :Оценка ;
+                                        :Значение -2 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#РыночнаяЦена1
+:РыночнаяЦена1 rdf:type owl:NamedIndividual ,
+                        :РыночнаяЦена ;
+               :Значение 3450000 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#РыночнаяЦена2
+:РыночнаяЦена2 rdf:type owl:NamedIndividual ,
+                        :РыночнаяЦена ;
+               :Значение 4000000 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#РыночнаяЦена3
+:РыночнаяЦена3 rdf:type owl:NamedIndividual ,
+                        :РыночнаяЦена ;
+               :Значение 5400000 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#РыночнаяЦена4
+:РыночнаяЦена4 rdf:type owl:NamedIndividual ,
+                        :РыночнаяЦена ;
+               :Значение 1700000 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#СтавкаЦБТекущая
+:СтавкаЦБТекущая rdf:type owl:NamedIndividual ,
+                          :ЭкономическийФактор ;
+                 :Актуальность "Текущий" ;
+                 :Значение 20 ;
+                 :Тип "СтавкаЦБ" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#СтавкиПоИпотеке
+:СтавкиПоИпотеке rdf:type owl:NamedIndividual ,
+                          :ЭкономическийФактор ;
+                 :Актуальность "Текущий" ;
+                 :Значение 25 ;
+                 :Тип "Ставки по ипотеке" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#УровеньИнфляцииТекущий
+:УровеньИнфляцииТекущий rdf:type owl:NamedIndividual ,
+                                 :ЭкономическийФактор ;
+                        :Актуальность "Текущий" ;
+                        :Значение 7 ;
+                        :Тип "Уровень инфляции" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#УровеньСпросПредложениеТекущий
+:УровеньСпросПредложениеТекущий rdf:type owl:NamedIndividual ,
+                                         :ЭкономическийФактор ;
+                                :Актуальность "Текущий" ;
+                                :Значение 10.2 ;
+                                :Тип "Уровень спроса и предложения" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ХорошаяОценкаИнфляция
+:ХорошаяОценкаИнфляция rdf:type owl:NamedIndividual ,
+                                :Оценка ;
+                       :Значение 3 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ХорошаяОценкаНаценка
+:ХорошаяОценкаНаценка rdf:type owl:NamedIndividual ,
+                               :Оценка ;
+                      :Значение 10 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ХорошаяОценкаСостояние
+:ХорошаяОценкаСостояние rdf:type owl:NamedIndividual ,
+                                 :Оценка ;
+                        :Значение 5 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#ХорошаяОценкаУдаленностьОтТочекИнтереса
+:ХорошаяОценкаУдаленностьОтТочекИнтереса rdf:type owl:NamedIndividual ,
+                                                  :Оценка ;
+                                         :Значение 2 .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Человек1
+:Человек1 rdf:type owl:NamedIndividual ,
+                   :Человек ;
+          :Владеет :Объект1 ;
+          :Возраст 32 ;
+          :Имя "Иванов Андрей" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Человек2
+:Человек2 rdf:type owl:NamedIndividual ,
+                   :Человек ;
+          :Владеет :Объект2 ;
+          :Возраст 6 ;
+          :Имя "Антонов Валерий Владимирович" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Человек3
+:Человек3 rdf:type owl:NamedIndividual ,
+                   :Человек ;
+          :Возраст 27 ;
+          :Имя "Белоусова Елена Александровна" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Человек4
+:Человек4 rdf:type owl:NamedIndividual ,
+                   :Человек ;
+          :Владеет :Объект3 ;
+          :Возраст 64 ;
+          :Имя "Шундин Павел Эдуардович" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Человек5
+:Человек5 rdf:type owl:NamedIndividual ,
+                   :Человек ;
+          :Возраст 43 ;
+          :Имя "Мозаева Мария Георгиевна" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Человек6
+:Человек6 rdf:type owl:NamedIndividual ,
+                   :Человек ;
+          :Возраст 23 ;
+          :Имя "Буденов Игорь Михайлович" .
+
+
+###  http://www.semanticweb.org/aleks/ontologies/2025/11/untitled-ontology-2#Человек7
+:Человек7 rdf:type owl:NamedIndividual ,
+                   :Человек ;
+          :Владеет :Объект4 ;
+          :Возраст 25 ;
+          :Имя "Буденова Анастасия Олеговна" .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+:ФакторРиска owl:deprecated "true"^^xsd:boolean .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+:obj rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:adr rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:udl rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:obr rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:price rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:obv rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:pt rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:pf rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:mul rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+:inf rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "Плохая удаленность от точек интереса" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ОбъектНедвижимости ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> :Адрес ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :adr
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :НаходитсяНа ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> :adr
+                                                                           ] ;
+                                                                 rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                            rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                                        <http://www.w3.org/2003/11/swrl#propertyPredicate> :УдаленностьОтТочекИнтереса ;
+                                                                                        <http://www.w3.org/2003/11/swrl#argument1> :adr ;
+                                                                                        <http://www.w3.org/2003/11/swrl#argument2> :udl
+                                                                                      ] ;
+                                                                            rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                       rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                                                   <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#greaterThan> ;
+                                                                                                   <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                                                rdf:first :udl ;
+                                                                                                                                                rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                                           rdf:first 15 ;
+                                                                                                                                                           rdf:rest rdf:nil
+                                                                                                                                                         ]
+                                                                                                                                              ]
+                                                                                                 ] ;
+                                                                                       rdf:rest rdf:nil
+                                                                                     ]
+                                                                          ]
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :Имеет ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> :ПлохаяОценкаУдаленностьОтТочекИнтереса
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "Хорошая инфляция" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ОбъектНедвижимости ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :Значение ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :УровеньИнфляцииТекущий ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> :inf
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#lessThan> ;
+                                                                             <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                          rdf:first :inf ;
+                                                                                                                          rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                     rdf:first 5 ;
+                                                                                                                                     rdf:rest rdf:nil
+                                                                                                                                   ]
+                                                                                                                        ]
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :Имеет ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> :ХорошаяОценкаИнфляция
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "Хорошая удаленность от точек интереса" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ОбъектНедвижимости ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> :Адрес ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :adr
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :НаходитсяНа ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> :adr
+                                                                           ] ;
+                                                                 rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                            rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                                        <http://www.w3.org/2003/11/swrl#propertyPredicate> :УдаленностьОтТочекИнтереса ;
+                                                                                        <http://www.w3.org/2003/11/swrl#argument1> :adr ;
+                                                                                        <http://www.w3.org/2003/11/swrl#argument2> :udl
+                                                                                      ] ;
+                                                                            rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                       rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                                                   <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#lessThan> ;
+                                                                                                   <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                                                rdf:first :udl ;
+                                                                                                                                                rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                                           rdf:first 10 ;
+                                                                                                                                                           rdf:rest rdf:nil
+                                                                                                                                                         ]
+                                                                                                                                              ]
+                                                                                                 ] ;
+                                                                                       rdf:rest rdf:nil
+                                                                                     ]
+                                                                          ]
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :Имеет ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> :ХорошаяОценкаУдаленностьОтТочекИнтереса
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "Обременение" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ОбъектНедвижимости ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> :Обременение ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :obr
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :Имеет ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> :obr
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :Имеет ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> :ПлохаяОценкаОбременение
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "Плохая наценка" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ОбъектНедвижимости ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> :РыночнаяЦена ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :price
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :ОцениваетсяВ ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> :price
+                                                                           ] ;
+                                                                 rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                            rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                                        <http://www.w3.org/2003/11/swrl#classPredicate> :ОбъявлениеНаПлощадке ;
+                                                                                        <http://www.w3.org/2003/11/swrl#argument1> :obv
+                                                                                      ] ;
+                                                                            rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                       rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                                                   <http://www.w3.org/2003/11/swrl#propertyPredicate> :ПродаетсяПриПомощи ;
+                                                                                                   <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                                                                   <http://www.w3.org/2003/11/swrl#argument2> :obv
+                                                                                                 ] ;
+                                                                                       rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                                  rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                                                              <http://www.w3.org/2003/11/swrl#propertyPredicate> :Значение ;
+                                                                                                              <http://www.w3.org/2003/11/swrl#argument1> :price ;
+                                                                                                              <http://www.w3.org/2003/11/swrl#argument2> :pt
+                                                                                                            ] ;
+                                                                                                  rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                                             rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                                                                         <http://www.w3.org/2003/11/swrl#propertyPredicate> :УказаннаяЦена ;
+                                                                                                                         <http://www.w3.org/2003/11/swrl#argument1> :obv ;
+                                                                                                                         <http://www.w3.org/2003/11/swrl#argument2> :pf
+                                                                                                                       ] ;
+                                                                                                             rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                                                        rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                                                                                    <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#divide> ;
+                                                                                                                                    <http://www.w3.org/2003/11/swrl#arguments> ( :mul
+                                                                                                                                                                                 :pf
+                                                                                                                                                                                 :pt
+                                                                                                                                                                               )
+                                                                                                                                  ] ;
+                                                                                                                        rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                                                                   rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                                                                                               <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#greaterThan> ;
+                                                                                                                                               <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                                                                                            rdf:first :mul ;
+                                                                                                                                                                                            rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                                                                                       rdf:first 1.5 ;
+                                                                                                                                                                                                       rdf:rest rdf:nil
+                                                                                                                                                                                                     ]
+                                                                                                                                                                                          ]
+                                                                                                                                             ] ;
+                                                                                                                                   rdf:rest rdf:nil
+                                                                                                                                 ]
+                                                                                                                      ]
+                                                                                                           ]
+                                                                                                ]
+                                                                                     ]
+                                                                          ]
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :Имеет ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> :ПлохаяОценкаНаценка
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "Хорошая наценка" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ОбъектНедвижимости ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> :РыночнаяЦена ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :price
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#propertyPredicate> :ОцениваетсяВ ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                                             <http://www.w3.org/2003/11/swrl#argument2> :price
+                                                                           ] ;
+                                                                 rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                            rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                                        <http://www.w3.org/2003/11/swrl#classPredicate> :ОбъявлениеНаПлощадке ;
+                                                                                        <http://www.w3.org/2003/11/swrl#argument1> :obv
+                                                                                      ] ;
+                                                                            rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                       rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                                                                   <http://www.w3.org/2003/11/swrl#propertyPredicate> :ПродаетсяПриПомощи ;
+                                                                                                   <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                                                                   <http://www.w3.org/2003/11/swrl#argument2> :obv
+                                                                                                 ] ;
+                                                                                       rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                                  rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                                                              <http://www.w3.org/2003/11/swrl#propertyPredicate> :Значение ;
+                                                                                                              <http://www.w3.org/2003/11/swrl#argument1> :price ;
+                                                                                                              <http://www.w3.org/2003/11/swrl#argument2> :pt
+                                                                                                            ] ;
+                                                                                                  rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                                             rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                                                                         <http://www.w3.org/2003/11/swrl#propertyPredicate> :УказаннаяЦена ;
+                                                                                                                         <http://www.w3.org/2003/11/swrl#argument1> :obv ;
+                                                                                                                         <http://www.w3.org/2003/11/swrl#argument2> :pf
+                                                                                                                       ] ;
+                                                                                                             rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                                                        rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                                                                                    <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#divide> ;
+                                                                                                                                    <http://www.w3.org/2003/11/swrl#arguments> ( :mul
+                                                                                                                                                                                 :pf
+                                                                                                                                                                                 :pt
+                                                                                                                                                                               )
+                                                                                                                                  ] ;
+                                                                                                                        rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                                                                                   rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                                                                                               <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#lessThan> ;
+                                                                                                                                               <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                                                                                            rdf:first :mul ;
+                                                                                                                                                                                            rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                                                                                       rdf:first 1.5 ;
+                                                                                                                                                                                                       rdf:rest rdf:nil
+                                                                                                                                                                                                     ]
+                                                                                                                                                                                          ]
+                                                                                                                                             ] ;
+                                                                                                                                   rdf:rest rdf:nil
+                                                                                                                                 ]
+                                                                                                                      ]
+                                                                                                           ]
+                                                                                                ]
+                                                                                     ]
+                                                                          ]
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :Имеет ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> :ХорошаяОценкаНаценка
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled> "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "Плохая инфляция" ;
+   rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :ОбъектНедвижимости ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :Значение ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> :УровеньИнфляцииТекущий ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> :inf
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#greaterThan> ;
+                                                                             <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                          rdf:first :inf ;
+                                                                                                                          rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                     rdf:first 5 ;
+                                                                                                                                     rdf:rest rdf:nil
+                                                                                                                                   ]
+                                                                                                                        ]
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#IndividualPropertyAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#propertyPredicate> :Имеет ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> :obj ;
+                                                       <http://www.w3.org/2003/11/swrl#argument2> :ПлохаяОценкаИнфляция
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
